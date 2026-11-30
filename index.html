@@ -23,18 +23,18 @@
     #status { min-height: 1.5em; margin-bottom: 0; }
     iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
   </style>
-  <script src="./unlock-v2.js" defer></script>
+  <script src="./unlock-v3.js" defer></script>
 </head>
 <body>
   <main>
     <h1>CEP Wrapped</h1>
-    <p>Enter the review passphrase to open the draft.</p>
-    <form id="unlock" data-review="./review-edf7ee9f6946f715ef24c5b1.enc">
+    <form id="unlock" data-review="./review-740f974b585463fb1d3f9c9c.enc" data-key-id="600000:povNHJzysFOzEXPTDB7e/w==" hidden>
+      <p>Enter the review passphrase to open the draft.</p>
       <label for="password">Passphrase</label>
       <input id="password" type="password" autocomplete="current-password" required>
       <button type="submit">Unlock review</button>
-      <p id="status" role="status"></p>
     </form>
+    <p id="status" role="status">Opening review…</p>
     <noscript><p>Enable JavaScript to unlock the draft.</p></noscript>
   </main>
 </body>
