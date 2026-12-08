@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-ty+DPHYnx1BPIBEu9jwbt0PPOLGTafk6VrxjiFP1UJU='; style-src 'unsafe-inline'; connect-src 'self'; frame-src 'self' about:; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>CEP Wrapped | Review access</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <style>
+    :root { color-scheme: dark; font: 1rem/1.5 Arial, sans-serif; background: #2b2171; color: white; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; }
+    main { width: min(30rem, calc(100% - 2rem)); padding: clamp(1.35rem, 5vw, 2.75rem); background: #1e1753; border: 1px solid #b2a9fb62; border-radius: 1.4rem; }
+    h1 { font: 700 clamp(2.2rem, 9vw, 3.8rem)/1 Georgia, serif; margin: .1rem 0 1rem; }
+    p { color: #e0ddf6; }
+    label { display: block; font-weight: 700; margin: 1.4rem 0 .4rem; }
+    input, button { font: inherit; border-radius: .55rem; padding: .7rem .85rem; min-height: 44px; }
+    input { width: 100%; background: #302672; color: white; border: 1px solid #a9a1d8; }
+    button { border: 0; background: #a9e8ff; color: #211852; font-weight: 700; cursor: pointer; margin-top: .9rem; }
+    button:disabled { opacity: .7; }
+    :focus-visible { outline: 2px solid #a9e8ff; outline-offset: 3px; }
+    #status { min-height: 1.5em; margin-bottom: 0; }
+    iframe { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; }
+  </style>
+  <script src="./unlock-v3.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>CEP Wrapped</h1>
+    <form id="unlock" data-review="./review-63288bf2ae7e8e8a013387eb.enc" data-key-id="600000:povNHJzysFOzEXPTDB7e/w==" hidden>
+      <p>Enter the review passphrase to open the draft.</p>
+      <label for="password">Passphrase</label>
+      <input id="password" type="password" autocomplete="current-password" required>
+      <button type="submit">Unlock review</button>
+    </form>
+    <p id="status" role="status">Opening review…</p>
+    <noscript><p>Enable JavaScript to unlock the draft.</p></noscript>
+  </main>
+</body>
+</html>
